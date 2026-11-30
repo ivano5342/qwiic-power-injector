@@ -1,0 +1,7 @@
+# Pick-and-place rotation corrections applied by scripts/export.sh.
+# One row per footprint: a regular expression that must match the whole footprint
+# name (the part after "parts:"), then the degrees to add (counter-clockwise).
+# Empty until the first JLCPCB placement preview: footprints imported from EasyEDA
+# data normally already match JLC's orientation. Add a row only after seeing a part
+# drawn rotated in that preview, and note the order or date it was seen on.
+footprint_regex,add_degrees

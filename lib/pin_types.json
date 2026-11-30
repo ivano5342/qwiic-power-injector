@@ -1,0 +1,22 @@
+{
+ "TLV62569DBVR": {
+  "_source": "TI SLVSDG1C (C141836) section 5, Pin Functions, SOT23-5: 1 EN, 2 GND, 3 SW, 4 VIN, 5 FB (checked 2026-11-12)",
+  "1": "input",
+  "2": "power_in",
+  "3": "output",
+  "4": "power_in",
+  "5": "input"
+ },
+ "SY6280AAC": {
+  "_source": "Silergy AN_SY6280 Rev 0.1 (C55136) p2 pinout drawing: 1 OUT, 2 GND, 3 ISET, 4 EN, 5 IN (checked 2026-11-12)",
+  "1": "power_out",
+  "2": "power_in",
+  "3": "passive",
+  "4": "input",
+  "5": "power_in"
+ },
+ "TYPE-C-31-M-12": {
+  "_source": "connector (symbol prefix USBC is not in the passive list)",
+  "*": "passive"
+ }
+}

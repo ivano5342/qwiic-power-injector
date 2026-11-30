@@ -1,0 +1,141 @@
+(footprint "IND-SMD_L4.0-W4.0_LQH44PN2R2MP0L"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "IND-SMD_L4.0-W4.0_LQH44PN2R2MP0L, 2 pads (EasyEDA land pattern)")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "85a82380-e73b-4b34-b974-bb686b19bf2a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IND-SMD_L4.0-W4.0_LQH44PN2R2MP0L"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "f8515215-63a1-482b-94c4-353af6cdc6c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dc4a7bf5-4dca-4724-9203-3a0c2fab809d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46acc35d-eb70-4aa2-8a28-e14b860e39fb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C36409"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f02bdcc-989a-4987-a00a-edb0bac2f1a1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2 -2.25)
+		(end 2 -2.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "93dc5647-f8c2-4be0-b707-e1ebca911a33")
+	)
+	(fp_line
+		(start -2 2.25)
+		(end 2 2.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "16eb42a9-2a9e-45c4-b7ea-1d00311b7cf0")
+	)
+	(fp_rect
+		(start -2.6 -2.3)
+		(end 2.6 2.3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cc12273b-4dfd-455d-8e80-15c6db2887d9")
+	)
+	(fp_rect
+		(start -2 -2)
+		(end 2 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b00586f0-e6ce-46d4-8a50-e42d200029b4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "723d10cd-660d-4f16-a6bf-ee8836982ab6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.65 0)
+		(size 1.4 3.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "eec597ca-0711-4361-8304-abb9156fa92a")
+	)
+	(pad "2" smd rect
+		(at 1.65 0)
+		(size 1.4 3.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b30d524e-1ede-43db-b506-d6faad693479")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../lib/parts.3dshapes/IND-SMD_L4.0-W4.0-H1.65.step"
+		(offset
+			(xyz 0 -0.0001 -0.0001)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

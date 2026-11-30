@@ -1,0 +1,9 @@
+{"grid": 0.1, "clearance": 0.20, "edge_clearance": 0.40,
+ "widths": {"VBUS": 0.5, "+5V": 0.5, "/SW": 0.5, "/QW_3V3": 0.4, "+3V3": 0.4, "GND": 0.4},
+ "via": {"diameter": 0.45, "drill": 0.25},
+ "signal_layers": ["F.Cu", "B.Cu"],
+ "order": ["/CC1", "/CC2", "VBUS", "+5V", "/SW", "/FB", "GND", "+3V3", "/QW_3V3"],
+ "pours": {"GND": ["F.Cu", "B.Cu"]},
+ "stitch": {"GND": 3.0},
+ "max_rips": 5,
+ "soft_keepouts": [{"refs": "^J", "cost": 4}]}
